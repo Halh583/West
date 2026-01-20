@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ANBAR UNIVERSITY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app light" id="mainApp">
+
+  <h1 id="title">ANBAR UNIVERSITY</h1>
+
+  <div class="buttons" id="topButtons">
+    <button onclick="toggleLanguage()" id="langBtn">Arabic</button>
+    <button onclick="toggleTheme()" id="themeBtn">Dark Mode</button>
+    <button onclick="openYouTube()" id="youtubeBtn">YouTube</button>
+    <button onclick="exitApp()" id="exitBtn">Exit</button>
+  </div>
+
+  <div class="buttons">
+    <button onclick="openTest()" id="testBtn">Test</button>
+  </div>
+
+  <div id="navButtons" class="hidden">
+    <button onclick="goBack()">Back</button>
+    <button onclick="goHome()">Home</button>
+  </div>
+
+  <div id="testOnlySection" class="hidden">
+    <button onclick="openAnatomy()" id="anatomyBtn">Anatomy</button>
+    <button onclick="openPhysiology()" id="physiologyBtn">Physiology</button>
+
+    <div id="anatomySection" class="hidden">
+      <button onclick="openAnatomyFirst()">First Semester</button>
+      <button>Second Semester</button>
+      <button>Final</button>
+    </div>
+  </div>
+
+  <div id="anatomyQuiz" class="hidden">
+    <h2 id="quizTitle">Anatomy – First Semester</h2>
+    <h3 id="timer">Time: 30</h3>
+    <div id="questionArea"></div>
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <div id="resultScreen" class="hidden">
+    <h2 id="finalResult"></h2>
+  </div>
+
+  <button id="showResultBtn" class="hidden" onclick="showFinalResult()">Show Result</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
